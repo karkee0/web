@@ -1,0 +1,21 @@
+*,
+*::before,
+*::after{
+    margin: 0 ;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-size: 1.3px;
+    font-weight: 400;
+
+}
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+
+}
+.header{
+    display: flex;
+    
+}
